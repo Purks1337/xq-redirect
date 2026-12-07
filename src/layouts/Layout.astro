@@ -20,9 +20,20 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#2a2a2a" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="googlebot" content="noindex, follow" />
+    <meta name="theme-color" content="#0E0F12" />
+    <link rel="canonical" href="https://quality-media.ru/" />
 
-    <link rel="icon" type="image/svg+xml" href={getAssetUrl('/assets/logo/star-monogram.svg')} />
+    <!-- Favicons -->
+    <link rel="icon" href={getAssetUrl('/favicon.ico')} sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href={getAssetUrl('/favicon.svg')} />
+    <link rel="icon" type="image/png" sizes="32x32" href={getAssetUrl('/favicon-32x32.png')} />
+    <link rel="icon" type="image/png" sizes="48x48" href={getAssetUrl('/favicon-48x48.png')} />
+    <link rel="icon" type="image/png" sizes="120x120" href={getAssetUrl('/favicon-120x120.png')} />
+    <link rel="icon" type="image/png" sizes="192x192" href={getAssetUrl('/favicon-192x192.png')} />
+    <link rel="apple-touch-icon" sizes="180x180" href={getAssetUrl('/apple-touch-icon.png')} />
+    <link rel="manifest" href={getAssetUrl('/site.webmanifest')} />
 
     <!-- Google Fonts: Unbounded, Golos Text, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
